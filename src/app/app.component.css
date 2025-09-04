@@ -1,0 +1,26 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 2rem 1rem;
+  gap: 2rem;
+}
+
+mat-toolbar {
+  display: flex;
+  justify-content: center;
+}
+
+.toolbar-title {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: black;
+  transition: transform 0.3s ease, color 0.3s ease;
+  cursor: default;
+
+  &:hover {
+    transform: scale(1.1);
+    color: blue;
+  }
+}

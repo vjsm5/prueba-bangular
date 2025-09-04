@@ -1,0 +1,9 @@
+<mat-card class="task-item" [ngClass]="{completed: task.completed}">
+  <mat-checkbox [checked]="task.completed" (change)="toggleCompleted()">
+    {{ task.title }}
+  </mat-checkbox>
+
+  <button mat-icon-button color="warn" (click)="deleteTask()">
+    <mat-icon>delete</mat-icon>
+  </button>
+</mat-card>
